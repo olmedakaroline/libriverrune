@@ -34,16 +34,34 @@ void pick_max() {
     (void)m;
 }
 
+void is_prime() {
+    int n = 97;
+    bool prime = (n > 1);
+    for (int d = 2; d * d <= n; ++d) {
+        if (n % d == 0) { prime = false; break; }
+    }
+    (void)prime;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int cedar_bridge();
-extern "C" void vivid_ember();
-extern "C" void sable_summit();
+extern "C" void swift_maple();
+extern "C" void silver_canyon();
 
 int main() {
     count_bits();
     factorial_sum();
     collect_triples();
     pick_max();
-    vivid_ember();
-    sable_summit();
+    is_prime();
+    merge_text();
+    swift_maple();
+    silver_canyon();
     return cedar_bridge();
 }
